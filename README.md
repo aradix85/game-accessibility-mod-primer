@@ -1,6 +1,6 @@
 # Screen-reader mods for video games: best practices
 
-These are my personal experiences after a year of building screen-reader mods for games as a hobby, as a blind player and a non-programmer who vibe-codes with AI (Claude Code). No guarantees: I share them in the hope that others get something out of them. Improvements and additions are very welcome.
+These are my personal experiences after a year of working on screen-reader mods for games as a hobby, as a blind player and a non-programmer who vibe-codes with AI (Claude Code). No guarantees: I share them in the hope that others get something out of them. Improvements and additions are very welcome.
 
 Why I wrote this: I found that everyone reinvents the wheel. Yet if you see a game as a system, and making an accessibility mod as a systematic analysis of that game, top down from the general to the specific, many of the same things help in many different games. So the heart of it is how you approach a game: research it as a system first, and only then play and build. That gives a general recipe. You still have to adapt it to each game, and it does not work for every kind of game: some are very hard to make accessible, such as real-time first-person 3D shooters and online MMORPGs.
 
