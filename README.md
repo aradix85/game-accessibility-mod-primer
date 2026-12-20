@@ -1,8 +1,10 @@
 # Screen-reader mods for video games: best practices
 
-General best practices for making games playable without sight, so that nobody has to reinvent the wheel. These are my personal experiences after a year of building such mods as a hobby, as a blind player and a non-programmer who vibe-codes with AI (Claude Code). No guarantees: I share them in the hope that others get something out of them. Improvements and additions are very welcome.
+These are my personal experiences after a year of building screen-reader mods for games as a hobby, as a blind player and a non-programmer who vibe-codes with AI (Claude Code). No guarantees: I share them in the hope that others get something out of them. Improvements and additions are very welcome.
 
-Seen top down, the recipe is the same for every game; what differs is the kind of game and the tools you need to read it. The measure throughout: what a blind player can do unaided, not how much text is spoken.
+Why I wrote this: I found that everyone reinvents the wheel. Yet if you see a game as a system, and making an accessibility mod as a systematic analysis of that game, top down from the general to the specific, many of the same things help in many different games. That gives a general recipe. You still have to adapt it to each game, and it does not work for every kind of game: some are very hard to make accessible, such as real-time first-person 3D shooters and online MMORPGs.
+
+The measure throughout: what a blind player can do unaided, not how much text is spoken.
 
 ## 1. Pick a game that can be modded
 
@@ -15,7 +17,8 @@ Seen top down, the recipe is the same for every game; what differs is the kind o
 ## 2. Research before you build
 
 - **Look for existing mods.** Mods by sighted modders are the richest source: a translation mod shows where all the text passes, a controller mod shows focus and input, a fix or co-op mod shows the game's rules. Mods for other games on the same engine help too. Look on GitHub, Nexus Mods, audiogames.net and accessiblegaming.wiki.
-- **Use the game's own help.** Built-in narration or a controller focus, its accessibility settings (quick-time events without a time limit, aim assist), developer leftovers such as a debug menu or console, and mods that remove barriers such as minigames.
+- **Use the game's own help.** Built-in narration or a controller focus, its accessibility settings (quick-time events without a time limit, aim assist), and mods that remove barriers such as minigames.
+- **Look for the developer and debug tools left in the game**: debug menus, a console, cheat commands, test levels, logging. They let you reach any scene, read the game's state and test your mod.
 - **Get the tools to read the game.** Unity with Mono: ILSpy. Unity with IL2CPP: Il2CppDumper or the loader's interop assemblies. Unreal: UE4SS and its dumps. A shipped `.pdb` names every function. Native code without symbols: Ghidra, last, one function at a time.
 - **Read the game's files before you write the mod.** Scripts, levels, texts and settings outrank the internet.
 - **Write the mod in the language the game or its loader speaks**: C# for Unity (BepInEx 5 for Mono, BepInEx 6 for IL2CPP, or MelonLoader), C++ or Lua for Unreal (UE4SS), the game's own script language where it has one. Then the game's own types and names are at hand.
