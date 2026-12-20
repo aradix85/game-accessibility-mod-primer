@@ -4,6 +4,7 @@ General best practices for making games playable without sight, so that nobody h
 
 ## 1. Pick a game that can be modded
 
+- **First search online whether an accessibility mod for the game already exists, finished or partial**, before you start with enthusiasm yourself. Improving or finishing one beats starting over.
 - The kind of game matters most. Turn-based games, story games, point-and-click, and strategy games and RPGs with a pause are good candidates. Real-time first-person 3D shooters are hard: everything hangs on aiming and moving in time.
 - Online multiplayer is mostly off limits: anti-cheat and the terms of service forbid running your own code, and a mod can get a player banned.
 - Never touch copy protection. Read the game's data instead.
@@ -21,7 +22,7 @@ General best practices for making games playable without sight, so that nobody h
 
 ## 3. Build your tools before the mod
 
-- **A bridge**: a small mod inside the running game that reads requests from a file and writes answers back. Queries (where am I, what is near, which screen is open) only read. Actions (press, walk) are separate and refuse a request that has gone stale. Your AI session uses it to look along, test and find things out without you playing. Keep it local, off by default, and out of the release.
+- **A bridge**: a small mod inside the running game that reads requests from a file and writes answers back; with Claude Code a small script on that file is enough, no MCP server needed. Queries (where am I, what is near, which screen is open) only read. Actions (press, walk) are separate and refuse a request that has gone stale. Your AI session uses it to look along, test and find things out without you playing. Keep it local, off by default, and out of the release.
 - **A map tool**: reads the static world from the game files, without the game: per area the exits, doors, things to use and people. The level files usually need the engine's own extraction tools first.
 - **A log of what the mod says**: every line it speaks, which the bridge hands back, so the AI hears what you would hear.
 - **Lay the map beside the bridge.** The map says what should be there, the bridge what is there now; a difference is a finding.
