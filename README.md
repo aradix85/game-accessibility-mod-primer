@@ -93,6 +93,10 @@ AI writes the code and maintains it, so it must stay easy to read and change:
 - Keep issues short and human; some authors ask for no AI-written text.
 - Offer what a text layer needs to the shared libraries for the game, so the next modder starts further.
 
+## See also
+
+- [gomods1/skills](https://github.com/gomods1/skills): a set of Claude Code skills for building accessibility mods. I have not tried it myself. Ready-made skills hand the AI a fixed recipe, and every game differs from it somewhere. Use them as input, never as a substitute for researching the game yourself, and review and question everything they produce.
+
 ---
 
 By aradix85. Written with AI assistance (Claude Code).
