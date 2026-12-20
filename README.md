@@ -1,6 +1,6 @@
 # Screen-reader mods for video games: best practices
 
-General best practices for making games playable without sight, so that nobody has to reinvent the wheel. They come from building such mods with AI (Claude Code) as a blind player and a non-programmer. Seen top down, the recipe is the same for every game; what differs is the kind of game and the tools you need to read it. The measure throughout: what a blind player can do unaided, not how much text is spoken.
+General best practices for making games playable without sight, so that nobody has to reinvent the wheel. These are my personal experiences after a year of building such mods as a hobby, as a blind player and a non-programmer who vibe-codes with AI (Claude Code). No guarantees: I share them in the hope that others get something out of them. Improvements and additions are very welcome. Seen top down, the recipe is the same for every game; what differs is the kind of game and the tools you need to read it. The measure throughout: what a blind player can do unaided, not how much text is spoken.
 
 ## 1. Pick a game that can be modded
 
@@ -90,4 +90,6 @@ AI writes the code and maintains it, so it must stay easy to read and change:
 
 ---
 
-Written with AI assistance (Claude Code).
+By aradix85. Written with AI assistance (Claude Code).
+
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): anyone may share and adapt this guide, as long as my name stays with it.
