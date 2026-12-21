@@ -4,6 +4,8 @@ These are my personal experiences after a year of working on screen-reader mods 
 
 Why I wrote this: I found that everyone reinvents the wheel. Yet if you see a game as a system, and making an accessibility mod as a systematic analysis of that game, top down from the general to the specific, many of the same things help in many different games. So the heart of it is how you approach a game: research it as a system first, and only then play and build. That gives a general recipe. You still have to adapt it to each game, and it does not work for every kind of game: some are very hard to make accessible, such as real-time first-person 3D shooters and online MMORPGs.
 
+I also found that your mindset shows in the end result. A mod gets better when working the game out and getting it right is the fun part, not just a hurdle before you can play.
+
 The measure throughout: what a blind player can do unaided, not how much text is spoken.
 
 ## 1. Pick a game that can be modded
